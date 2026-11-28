@@ -106,7 +106,7 @@
         <h3>2.3 Thông tin do SDK bên thứ ba tự động thu thập</h3>
         <p>Các dịch vụ bên thứ ba tích hợp trong Game có thể tự động thu thập các thông tin như:</p>
         <ul>
-          <li>Mã định danh thiết bị, bao gồm mã nhận dạng quảng cáo (Android Advertising ID) và mã cài đặt ứng dụng (app-instance ID);</li>
+          <li>Mã định danh thiết bị, bao gồm mã nhận dạng quảng cáo (Android Advertising ID trên Android và IDFA trên iOS; trên iOS, Game chỉ sử dụng IDFA nếu người chơi đồng ý trong hộp thoại App Tracking Transparency (ATT), nếu không chỉ quảng cáo không cá nhân hóa được hiển thị) và mã cài đặt ứng dụng (app-instance ID);</li>
           <li>Địa chỉ IP (có thể được dùng để suy ra vị trí gần đúng, ví dụ quốc gia hoặc thành phố);</li>
           <li>Thông tin thiết bị và ứng dụng: kiểu máy, phiên bản hệ điều hành, ngôn ngữ, kích thước màn hình, loại mạng, phiên bản ứng dụng;</li>
           <li>Dữ liệu sử dụng: số lần mở app, thời lượng phiên chơi, sự kiện trong game (ví dụ bắt đầu/kết thúc màn), tương tác với quảng cáo (lượt hiển thị, lượt nhấp);</li>
@@ -134,7 +134,7 @@
           <li><strong>Quảng cáo cá nhân hóa và không cá nhân hóa.</strong> Đối tác quảng cáo có thể hiển thị quảng cáo cá nhân hóa dựa trên mã nhận dạng quảng cáo và hoạt động của bạn, hoặc quảng cáo không cá nhân hóa dựa trên ngữ cảnh (ví dụ ứng dụng đang dùng và vị trí chung).</li>
           <li><strong>Sự đồng ý (EEA, Vương quốc Anh, Thụy Sĩ).</strong> Khi pháp luật yêu cầu (như GDPR), Game hiển thị biểu mẫu đồng ý của <strong>Google User Messaging Platform (UMP)</strong> trước khi dùng quảng cáo cá nhân hóa. Bạn có thể thay đổi lựa chọn sau trong mục quyền riêng tư/đồng ý ở phần cài đặt của game (nếu có).</li>
           <li><strong>Luật quyền riêng tư các bang Hoa Kỳ (ví dụ CCPA/CPRA).</strong> Khi được yêu cầu, chúng tôi tôn trọng yêu cầu từ chối việc "bán" hoặc "chia sẻ" thông tin cá nhân cho quảng cáo nhắm mục tiêu, thông qua công cụ đồng ý của đối tác quảng cáo hoặc khi bạn liên hệ với chúng tôi.</li>
-          <li><strong>Kiểm soát mã nhận dạng quảng cáo.</strong> Trên Android, bạn có thể đặt lại hoặc xóa mã nhận dạng quảng cáo, hoặc tắt quảng cáo cá nhân hóa tại <em>Cài đặt → Google → Quảng cáo</em> (hoặc <em>Cài đặt → Quyền riêng tư → Quảng cáo</em>, tùy thiết bị).</li>
+          <li><strong>Kiểm soát mã nhận dạng quảng cáo.</strong> Trên Android, bạn có thể đặt lại hoặc xóa mã nhận dạng quảng cáo, hoặc tắt quảng cáo cá nhân hóa tại <em>Cài đặt → Google → Quảng cáo</em> (hoặc <em>Cài đặt → Quyền riêng tư → Quảng cáo</em>, tùy thiết bị). Trên iOS, Game chỉ dùng IDFA nếu bạn đồng ý trong hộp thoại App Tracking Transparency (ATT); nếu không, chỉ quảng cáo không cá nhân hóa được hiển thị. Bạn có thể quản lý quyền theo dõi và quảng cáo trên iOS tại <em>Cài đặt &gt; Quyền riêng tư &amp; Bảo mật &gt; Theo dõi; Cài đặt &gt; Quyền riêng tư &gt; Quảng cáo của Apple</em>.</li>
         </ul>
 
         <h2 id="tre-em">5. Trẻ em</h2>
@@ -142,7 +142,7 @@
 
         <h2 id="xoa-du-lieu">6. Xóa dữ liệu</h2>
         <ul>
-          <li><strong>Dữ liệu trên thiết bị:</strong> Gỡ cài đặt Game, hoặc xóa dữ liệu ứng dụng trong phần cài đặt Android, sẽ xóa vĩnh viễn tiến trình chơi và cài đặt lưu trên thiết bị.</li>
+          <li><strong>Dữ liệu trên thiết bị:</strong> Gỡ ứng dụng trên iOS, hoặc gỡ cài đặt Game / xóa dữ liệu ứng dụng trong phần cài đặt Android, sẽ xóa vĩnh viễn tiến trình chơi và cài đặt lưu trên thiết bị.</li>
           <li><strong>Yêu cầu xóa dữ liệu:</strong> Bạn có thể yêu cầu chúng tôi xóa mọi dữ liệu liên quan đến bạn bằng cách gửi email đến <span class="email">hungnguyendev.work@gmail.com</span> với tiêu đề "Yêu cầu xóa dữ liệu" và tên Game. Chúng tôi sẽ phản hồi trong vòng 30 ngày. Vì Game không có tài khoản, chúng tôi có thể hỏi mã cài đặt ứng dụng hoặc mã nhận dạng quảng cáo (nếu bạn muốn cung cấp) để giúp nhà cung cấp bên thứ ba tìm được dữ liệu.</li>
           <li><strong>Dữ liệu bên thứ ba:</strong> Bạn cũng có thể đặt lại mã nhận dạng quảng cáo (xem mục 4) và dùng công cụ xóa dữ liệu do Google và AppLovin cung cấp trong chính sách của họ.</li>
         </ul>

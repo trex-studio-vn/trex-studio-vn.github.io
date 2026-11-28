@@ -106,7 +106,7 @@
         <h3>2.3 Information collected automatically by third-party SDKs</h3>
         <p>The third-party services built into the Games may automatically collect information such as:</p>
         <ul>
-          <li>Device identifiers, including the mobile advertising ID (Android Advertising ID) and app-instance IDs;</li>
+          <li>Device identifiers, including the mobile advertising ID (Android Advertising ID on Android and IDFA on iOS; on iOS, the Game only uses IDFA if the player consents in the App Tracking Transparency (ATT) prompt, otherwise only non-personalized ads are served) and app-instance IDs;</li>
           <li>IP address (which may be used to infer approximate location, e.g. country or city);</li>
           <li>Device and app information: device model, operating system version, language, screen size, network type, app version;</li>
           <li>Usage data: app opens, session length, game events (e.g. level started/finished), ad interactions (impressions, clicks);</li>
@@ -134,7 +134,7 @@
           <li><strong>Personalized and non-personalized ads.</strong> Our ad partners may show personalized ads based on your advertising ID and activity, or non-personalized ads based on context (e.g. the app and general location).</li>
           <li><strong>Consent (EEA, UK, Switzerland).</strong> Where required by law (such as the GDPR), the Games show a consent form powered by the <strong>Google User Messaging Platform (UMP)</strong> before personalized ads are used. You can change your choice later from the privacy/consent option in the game's settings, where available.</li>
           <li><strong>US state privacy laws (e.g. CCPA/CPRA).</strong> Where required, we honor opt-out requests for the "sale" or "sharing" of personal information for targeted advertising, through the consent tools provided by our ad partners or by contacting us.</li>
-          <li><strong>Advertising ID controls.</strong> On Android you can reset or delete your advertising ID, or opt out of personalized ads, at <em>Settings → Google → Ads</em> (or <em>Settings → Privacy → Ads</em>, depending on your device).</li>
+          <li><strong>Advertising ID controls.</strong> On Android you can reset or delete your advertising ID, or opt out of personalized ads, at <em>Settings → Google → Ads</em> (or <em>Settings → Privacy → Ads</em>, depending on your device). On iOS, the Game only uses IDFA if you consent in the App Tracking Transparency (ATT) prompt; otherwise only non-personalized ads are served. You can manage tracking and ad settings on iOS at <em>Settings &gt; Privacy &amp; Security &gt; Tracking; Settings &gt; Privacy &gt; Apple Advertising</em>.</li>
         </ul>
 
         <h2 id="children">5. Children</h2>
@@ -142,7 +142,7 @@
 
         <h2 id="deletion">6. Data deletion</h2>
         <ul>
-          <li><strong>Local data:</strong> Uninstalling the Game, or clearing the app's data in Android settings, permanently deletes your game progress and settings stored on the device.</li>
+          <li><strong>Local data:</strong> Uninstalling the app on iOS, or uninstalling the Game / clearing the app's data in Android settings, permanently deletes your game progress and settings stored on the device.</li>
           <li><strong>Request deletion:</strong> You can ask us to delete any data related to you by emailing <span class="email">hungnguyendev.work@gmail.com</span> with the subject "Data deletion request" and the name of the Game. We will respond within 30 days. Because the Games have no accounts, we may ask for your app-instance or advertising ID (if you wish to share it) to help third-party providers locate the data.</li>
           <li><strong>Third-party data:</strong> You can also reset your advertising ID (see section 4) and use the deletion tools offered by Google and AppLovin through their privacy policies.</li>
         </ul>

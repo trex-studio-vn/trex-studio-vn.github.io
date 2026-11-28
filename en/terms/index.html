@@ -9,39 +9,96 @@
 <link rel="alternate" hreflang="vi" href="https://trex-studio-vn.github.io/terms/">
 <link rel="alternate" hreflang="en" href="https://trex-studio-vn.github.io/en/terms/">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;700;800&family=Silkscreen:wght@700&family=VT323&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
+<script>document.documentElement.classList.add('has-js');</script>
 </head>
 <body>
 <header class="site-header">
-  <div class="wrap">
-    <a class="logo" href="/en/"><span class="logo-mark">T</span>Trex Studio</a>
-    <nav class="nav" aria-label="Main navigation">
-      <a href="/en/#games">Games</a>
+  <div class="wrap header-inner">
+    <a class="brand" href="/en/">
+      <svg class="brand-emblem" width="40" height="40" viewBox="0 0 64 64" aria-hidden="true">
+        <defs>
+          <linearGradient id="hdr-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2D7CFF"/><stop offset="1" stop-color="#102D94"/></linearGradient>
+          <linearGradient id="hdr-rex" x1="0.2" y1="0" x2="0.8" y2="1"><stop offset="0" stop-color="#96EC7D"/><stop offset="0.55" stop-color="#6BCB5B"/><stop offset="1" stop-color="#22652A"/></linearGradient>
+          <radialGradient id="hdr-candy" cx="0.35" cy="0.32" r="0.68"><stop offset="0" stop-color="#FF6B78"/><stop offset="0.6" stop-color="#D93A3A"/><stop offset="1" stop-color="#7A1414"/></radialGradient>
+        </defs>
+        <rect x="4" y="7" width="56" height="53" rx="14" fill="#091338"/>
+        <rect x="4" y="4" width="56" height="53" rx="14" fill="url(#hdr-bg)" stroke="#0F172A" stroke-width="3"/>
+        <path d="M12 10 H52" stroke="#93C5FD" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M15 47 V25 C15 16 22 12 31 12 H44 C48 12 50 14.5 50 18.5 V25 C50 28 48 30 45 30 H34 V33.5 H45 C47.5 33.5 49 35 49 37 C49 39.5 46.5 41 42.5 41 H33 V47 Z" fill="url(#hdr-rex)" stroke="#0F172A" stroke-width="2.8" stroke-linejoin="round"/>
+        <path d="M19 23 C19 18 23 15.5 29 15.5 H42" fill="none" stroke="#DCFCE7" stroke-opacity="0.7" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M36 30 L38.5 33.5 L41 30 M42 30 L44.5 33.5 L47 30" fill="#FCF9F2" stroke="#0F172A" stroke-width="1.2" stroke-linejoin="round"/>
+        <circle cx="29" cy="21" r="3.6" fill="#0F172A"/>
+        <circle cx="27.8" cy="19.8" r="1.3" fill="#FFFFFF"/>
+        <circle cx="48" cy="46" r="7" fill="url(#hdr-candy)" stroke="#0F172A" stroke-width="2.2"/>
+        <circle cx="45.8" cy="43.8" r="1.8" fill="#FFFFFF" fill-opacity="0.9"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">Trex Studio</span>
+        <span class="brand-tag">RETRO POP GAMES</span>
+      </span>
+    </a>
+
+    <div class="header-controls">
+      <a class="lang-pill" href="/terms/" hreflang="vi" lang="vi" aria-label="Chuyển sang tiếng Việt">VI</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+
+    <nav id="main-nav" class="nav" aria-label="Main navigation">
+      <a href="/en/#lines-flow-98">Lines Flow 98</a>
+      <a href="/en/#about">About</a>
       <a href="/en/privacy-policy/">Privacy</a>
       <a href="/en/terms/" aria-current="page">Terms</a>
       <a href="/en/#contact">Contact</a>
-      <a class="lang" href="/terms/" hreflang="vi" lang="vi">VI</a>
     </nav>
   </div>
 </header>
 
 <main class="doc">
-  <div class="wrap">
-    <article class="window">
-      <div class="window-title"><span>Terms of Use</span><span class="btns" aria-hidden="true"><i></i><i></i><i></i></span></div>
+  <div class="wrap wrap-narrow">
+    <p class="doc-crumb"><a href="/en/">← Trex Studio Home</a></p>
+    <article class="window-card">
+      <div class="window-titlebar">
+        <span class="titlebar-label"><span class="pixel-chip">TERMS</span><span>Terms of Use</span></span>
+        <span class="win-controls" aria-hidden="true"><span>—</span><span>□</span><span class="is-close">✕</span></span>
+      </div>
       <div class="window-body">
         <h1>Terms of Use</h1>
         <p class="meta">Effective date: November 28, 2026 · Last updated: November 28, 2026</p>
 
         <p>These Terms of Use ("Terms") apply to the mobile games published by <strong>Trex Studio</strong> ("we", "us"), including <strong>Lines Flow 98</strong> (the "Games"). By downloading or playing the Games, you agree to these Terms. If you do not agree, please do not use the Games.</p>
 
-        <h2>1. License to use</h2>
+        <nav class="toc" aria-label="Contents">
+          <strong>Contents</strong>
+          <ol>
+            <li><a href="#license">License to use</a></li>
+            <li><a href="#free-ads">Free, ad-supported games</a></li>
+            <li><a href="#acceptable-use">Acceptable use</a></li>
+            <li><a href="#ip">Intellectual property</a></li>
+            <li><a href="#game-data">Game data</a></li>
+            <li><a href="#privacy">Privacy</a></li>
+            <li><a href="#updates">Updates and availability</a></li>
+            <li><a href="#disclaimer">Disclaimer</a></li>
+            <li><a href="#liability">Limitation of liability</a></li>
+            <li><a href="#store-terms">Store terms</a></li>
+            <li><a href="#changes">Changes to these Terms</a></li>
+            <li><a href="#governing-law">Governing law</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="license">1. License to use</h2>
         <p>We grant you a personal, non-exclusive, non-transferable, revocable license to download and play the Games on devices you own or control, for your personal, non-commercial entertainment.</p>
 
-        <h2>2. Free, ad-supported games</h2>
+        <h2 id="free-ads">2. Free, ad-supported games</h2>
         <p>The Games are free to play and supported by advertising. Ads are provided by third parties (such as Google AdMob and AppLovin MAX). We are not responsible for the content of third-party ads or for products and websites they link to. Some Games may offer optional rewarded ads (for example, watching an ad to get a hint or an extra move); watching them is always your choice.</p>
 
-        <h2>3. Acceptable use</h2>
+        <h2 id="acceptable-use">3. Acceptable use</h2>
         <p>You agree not to:</p>
         <ul>
           <li>copy, modify, decompile, reverse engineer, or redistribute the Games, except as allowed by law;</li>
@@ -49,34 +106,34 @@
           <li>use the Games for any unlawful purpose.</li>
         </ul>
 
-        <h2>4. Intellectual property</h2>
+        <h2 id="ip">4. Intellectual property</h2>
         <p>The Games, including their code, graphics, sounds, names and logos, are owned by Trex Studio or its licensors and are protected by intellectual property laws. These Terms do not give you any ownership rights.</p>
 
-        <h2>5. Game data</h2>
+        <h2 id="game-data">5. Game data</h2>
         <p>Your progress and settings are stored locally on your device. They may be lost if you uninstall the Game, clear its data, or change devices. We are not responsible for lost local data.</p>
 
-        <h2>6. Privacy</h2>
+        <h2 id="privacy">6. Privacy</h2>
         <p>Our <a href="/en/privacy-policy/">Privacy Policy</a> explains how information is handled when you use the Games.</p>
 
-        <h2>7. Updates and availability</h2>
+        <h2 id="updates">7. Updates and availability</h2>
         <p>We may update, change, or stop offering any Game or feature at any time, with or without notice. Some updates may be required to keep playing.</p>
 
-        <h2>8. Disclaimer</h2>
+        <h2 id="disclaimer">8. Disclaimer</h2>
         <p>The Games are provided "as is" and "as available", without warranties of any kind, to the extent permitted by law. We do not guarantee that the Games will be error-free or uninterrupted.</p>
 
-        <h2>9. Limitation of liability</h2>
+        <h2 id="liability">9. Limitation of liability</h2>
         <p>To the maximum extent permitted by law, Trex Studio is not liable for any indirect, incidental, or consequential damages arising from your use of the Games. Nothing in these Terms limits rights you have under consumer protection laws that cannot be waived.</p>
 
-        <h2>10. Store terms</h2>
+        <h2 id="store-terms">10. Store terms</h2>
         <p>If you downloaded a Game from Google Play, the Google Play Terms of Service also apply. If these Terms conflict with the store's terms, the store's terms prevail to the extent required.</p>
 
-        <h2>11. Changes to these Terms</h2>
+        <h2 id="changes">11. Changes to these Terms</h2>
         <p>We may update these Terms from time to time. The new version will be posted on this page with a new "Last updated" date. Continuing to use the Games after a change means you accept the updated Terms.</p>
 
-        <h2>12. Governing law</h2>
+        <h2 id="governing-law">12. Governing law</h2>
         <p>These Terms are governed by the laws of Vietnam, without prejudice to any mandatory consumer protection laws of the country where you live.</p>
 
-        <h2>13. Contact</h2>
+        <h2 id="contact">13. Contact</h2>
         <p>Developer: <strong>Trex Studio</strong><br>Email: <span class="email">hungnguyendev.work@gmail.com</span></p>
         <p><a href="mailto:hungnguyendev.work@gmail.com">Send us an email</a> · <a href="/terms/" hreflang="vi" lang="vi">Phiên bản tiếng Việt</a></p>
       </div>
@@ -85,15 +142,27 @@
 </main>
 
 <footer class="site-footer">
-  <div class="wrap">
-    <span>© 2026 Trex Studio</span>
-    <nav aria-label="Footer links">
+  <div class="wrap footer-inner">
+    <div class="footer-brand"><span>© 2026 Trex Studio</span></div>
+    <nav class="footer-nav" aria-label="Footer links">
       <a href="/en/">Home</a>
-      <a href="/en/privacy-policy/">Privacy</a>
+      <a href="/en/privacy-policy/">Privacy Policy</a>
       <a href="/en/#contact">Contact</a>
-      <a href="/terms/" hreflang="vi" lang="vi">Tiếng Việt</a>
+      <a href="/terms/" hreflang="vi" lang="vi">Tiếng Việt (VI)</a>
     </nav>
   </div>
 </footer>
+
+<script>
+(function(){
+  var btn = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('main-nav');
+  if (!btn || !nav) return;
+  btn.addEventListener('click', function(){
+    var open = nav.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+})();
+</script>
 </body>
 </html>

@@ -1,0 +1,7 @@
+# app-ads.txt for Trex Studio (https://trex-studio-vn.github.io/app-ads.txt)
+#
+# PLACEHOLDER - no ad network lines have been added yet.
+# The owner will add the authorized seller lines from the Google AdMob and
+# AppLovin MAX dashboards here before/at the time ads go live. Format:
+#   <ad system domain>, <publisher account ID>, <DIRECT|RESELLER>, <cert authority ID>
+# Copy each line exactly as shown in the ad network dashboard. Do not invent IDs.

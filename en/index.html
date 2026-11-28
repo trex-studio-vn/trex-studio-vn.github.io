@@ -3,84 +3,275 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trex Studio – Fun casual mobile games</title>
-<meta name="description" content="Trex Studio is a Vietnamese game studio making free-to-play casual mobile games. First game: Lines Flow 98, coming soon on Google Play.">
+<title>Trex Studio – Fun Retro Pop Mobile Games</title>
+<meta name="description" content="Trex Studio is a Vietnamese game studio making free-to-play casual mobile games. First game: Lines Flow 98, coming soon on the App Store and Google Play.">
 <link rel="canonical" href="https://trex-studio-vn.github.io/en/">
 <link rel="alternate" hreflang="vi" href="https://trex-studio-vn.github.io/">
 <link rel="alternate" hreflang="en" href="https://trex-studio-vn.github.io/en/">
 <link rel="alternate" hreflang="x-default" href="https://trex-studio-vn.github.io/">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;700;800&family=Silkscreen:wght@700&family=VT323&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
+<script>document.documentElement.classList.add('has-js');</script>
 </head>
 <body>
 <header class="site-header">
-  <div class="wrap">
-    <a class="logo" href="/en/"><span class="logo-mark">T</span>Trex Studio</a>
-    <nav class="nav" aria-label="Main navigation">
-      <a href="/en/#games">Games</a>
+  <div class="wrap header-inner">
+    <a class="brand" href="/en/">
+      <svg class="brand-emblem" width="40" height="40" viewBox="0 0 64 64" aria-hidden="true">
+        <defs>
+          <linearGradient id="hdr-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2D7CFF"/><stop offset="1" stop-color="#102D94"/></linearGradient>
+          <linearGradient id="hdr-rex" x1="0.2" y1="0" x2="0.8" y2="1"><stop offset="0" stop-color="#96EC7D"/><stop offset="0.55" stop-color="#6BCB5B"/><stop offset="1" stop-color="#22652A"/></linearGradient>
+          <radialGradient id="hdr-candy" cx="0.35" cy="0.32" r="0.68"><stop offset="0" stop-color="#FF6B78"/><stop offset="0.6" stop-color="#D93A3A"/><stop offset="1" stop-color="#7A1414"/></radialGradient>
+        </defs>
+        <rect x="4" y="7" width="56" height="53" rx="14" fill="#091338"/>
+        <rect x="4" y="4" width="56" height="53" rx="14" fill="url(#hdr-bg)" stroke="#0F172A" stroke-width="3"/>
+        <path d="M12 10 H52" stroke="#93C5FD" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M15 47 V25 C15 16 22 12 31 12 H44 C48 12 50 14.5 50 18.5 V25 C50 28 48 30 45 30 H34 V33.5 H45 C47.5 33.5 49 35 49 37 C49 39.5 46.5 41 42.5 41 H33 V47 Z" fill="url(#hdr-rex)" stroke="#0F172A" stroke-width="2.8" stroke-linejoin="round"/>
+        <path d="M19 23 C19 18 23 15.5 29 15.5 H42" fill="none" stroke="#DCFCE7" stroke-opacity="0.7" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M36 30 L38.5 33.5 L41 30 M42 30 L44.5 33.5 L47 30" fill="#FCF9F2" stroke="#0F172A" stroke-width="1.2" stroke-linejoin="round"/>
+        <circle cx="29" cy="21" r="3.6" fill="#0F172A"/>
+        <circle cx="27.8" cy="19.8" r="1.3" fill="#FFFFFF"/>
+        <circle cx="48" cy="46" r="7" fill="url(#hdr-candy)" stroke="#0F172A" stroke-width="2.2"/>
+        <circle cx="45.8" cy="43.8" r="1.8" fill="#FFFFFF" fill-opacity="0.9"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">Trex Studio</span>
+        <span class="brand-tag">RETRO POP GAMES</span>
+      </span>
+    </a>
+
+    <div class="header-controls">
+      <a class="lang-pill" href="/" hreflang="vi" lang="vi" aria-label="Chuyển sang tiếng Việt">VI</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+
+    <nav id="main-nav" class="nav" aria-label="Main navigation">
+      <a href="#lines-flow-98">Lines Flow 98</a>
+      <a href="#about">About</a>
       <a href="/en/privacy-policy/">Privacy</a>
       <a href="/en/terms/">Terms</a>
-      <a href="/en/#contact">Contact</a>
-      <a class="lang" href="/" hreflang="vi" lang="vi">VI</a>
+      <a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
 
 <main>
-  <div class="wrap">
-    <section class="hero">
-      <h1>Small games, <span class="pop">big fun</span>.</h1>
-      <p>Trex Studio is a small game studio based in Vietnam. We make free-to-play casual mobile games that are easy to pick up in a few minutes and fun enough to come back to every day.</p>
-    </section>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">INDIE MOBILE PUZZLE · VIETNAM</span>
+        <h1>Small games, <span class="pop-wrap"><span class="pop-mark">big fun</span>.</span></h1>
+        <p class="hero-desc">
+          Trex Studio is an independent mobile game studio based in Vietnam. We craft free-to-play Retro Pop puzzle games that are effortless to pick up in minutes, smooth offline, and rewarding to come back to every day.
+        </p>
 
-    <section id="games">
-      <h2>Our games</h2>
-      <div class="games">
-        <article class="window">
-          <div class="window-title"><span>LinesFlow98.exe</span><span class="btns" aria-hidden="true"><i></i><i></i><i></i></span></div>
-          <div class="window-body game">
-            <img class="game-icon" src="/assets/lines-flow-98.svg" alt="" width="72" height="72">
-            <div>
-              <h3>Lines Flow 98</h3>
-              <p>A ball-line puzzle on a 9×9 board in a Retro 98 + Pop style. Line up 5 balls of the same color to score!</p>
-              <span class="badge">Coming soon on Google Play</span>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
+        <div class="candy-parade" aria-hidden="true">
+          <span class="candy-orb orb-red">♥</span>
+          <span class="candy-orb orb-blue">💧</span>
+          <span class="candy-orb orb-green">🍃</span>
+          <span class="candy-orb orb-yellow">★</span>
+          <span class="candy-orb orb-purple">🌙</span>
+          <span class="candy-orb orb-cyan">👑</span>
+          <span class="candy-orb orb-orange">⚡</span>
+        </div>
 
-    <section id="policies">
-      <h2>Policies</h2>
-      <div class="links-grid">
-        <a class="btn" href="/en/privacy-policy/">Privacy Policy</a>
-        <a class="btn" href="/en/terms/">Terms of Use</a>
-      </div>
-    </section>
-
-    <section id="contact">
-      <div class="window">
-        <div class="window-title"><span>Contact</span><span class="btns" aria-hidden="true"><i></i><i></i><i></i></span></div>
-        <div class="window-body">
-          <p style="margin-top:0">Feedback, bug reports, data requests or partnerships — email us at:</p>
-          <p><span class="email">hungnguyendev.work@gmail.com</span></p>
-          <a class="btn primary" style="display:inline-block" href="mailto:hungnguyendev.work@gmail.com">Send an email</a>
+        <div class="hero-actions">
+          <a class="btn-3d is-pop" href="#lines-flow-98">Explore Lines Flow 98</a>
+          <a class="btn-3d is-cream" href="#contact">Contact Studio</a>
         </div>
       </div>
-    </section>
-  </div>
+
+      <div class="hero-stage">
+        <div class="stage-glow">
+          <svg class="sparkle-accent" viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M32 4 L38 26 L60 32 L38 38 L32 60 L26 38 L4 32 L26 26 Z" fill="#FFE14D" stroke="#0F172A" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M32 16 L35 29 L48 32 L35 35 L32 48 L29 35 L16 32 L29 29 Z" fill="#FFFFFF"/>
+          </svg>
+          <img class="phone-shot" src="/assets/gameplay-en.webp" alt="Lines Flow 98 Style C Retro Pop gameplay preview showing 7 color-blind friendly candy balls, conveyor queue, hold slots, and 3D boosters" width="540" height="1100">
+          <div class="floating-icon-card">
+            <img src="/assets/icon-lines-flow-98.webp" alt="Lines Flow 98 app icon" width="320" height="320">
+            <div class="floating-meta">
+              <strong>Lines Flow 98</strong>
+              <span class="led-pill">9×9 · OFFLINE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="lines-flow-98" class="section">
+    <div class="wrap">
+      <div class="section-heading">
+        <h2>Our First Game</h2>
+        <span class="section-sub-pill">Style C · Retro Pop Puzzle</span>
+      </div>
+
+      <article class="window-card">
+        <div class="window-titlebar">
+          <span class="titlebar-label">
+            <span class="pixel-chip">LINES FLOW 98</span>
+            <span>9×9 Board · Classic 98 meets Candy Pop</span>
+          </span>
+          <span class="win-controls" aria-hidden="true"><span>—</span><span>□</span><span class="is-close">✕</span></span>
+        </div>
+
+        <div class="window-body">
+          <div class="game-hero-row">
+            <div class="store-icon-frame">
+              <img src="/assets/icon-lines-flow-98.webp" alt="Lines Flow 98 official icon" width="320" height="320">
+            </div>
+            <div class="game-intro">
+              <h3>Lines Flow 98</h3>
+              <p>
+                Inspired by the classic Lines 98 puzzle with a tactile <strong>Retro Pop</strong> look. Guide glossy candy balls across a 9×9 board, manage the conveyor queue and hold tray, and clear 5+ in a row for crisp combos!
+              </p>
+              <div class="tag-row">
+                <span class="tag-chip">9×9 Puzzle</span>
+                <span class="tag-chip">Colorblind Friendly</span>
+                <span class="tag-chip">Offline Play</span>
+                <span class="tag-chip">Free to Play</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="features-grid">
+            <div class="feature-card">
+              <span class="feature-num"><span class="feature-dot">♥</span> 01 · CLEAR READABILITY</span>
+              <h4>Match 5+ candy balls (color-blind friendly symbols)</h4>
+              <p>Seven glossy 3D candy spheres paired with distinct high-contrast symbols (Heart, Droplet, Leaf, Star, Crescent, Crown, Bolt) for effortless legibility.</p>
+            </div>
+            <div class="feature-card">
+              <span class="feature-num"><span class="feature-dot">⚡</span> 02 · TACTICAL DEPTH</span>
+              <h4>Conveyor queue, hold tray &amp; strategic boosters</h4>
+              <p>Preview upcoming drops on the conveyor, park balls in hold slots, and turn tight boards around with 3D Shuffle, Hammer, and Vacuum boosters.</p>
+            </div>
+            <div class="feature-card">
+              <span class="feature-num"><span class="feature-dot">★</span> 03 · ALL DEVICES</span>
+              <h4>Smooth offline play on all iOS and Android devices</h4>
+              <p>Lightweight performance with no account or login required — jump into a quick session anytime, even without an internet connection.</p>
+            </div>
+          </div>
+
+          <div class="kit-showcase">
+            <img src="/assets/candy-boosters-kit.webp" alt="Lines Flow 98 Option 1 Chunky Candy Sculpt balls, brick and ice obstacles, and Shuffle, Hammer, Vacuum boosters" width="760" height="220" loading="lazy">
+            <p class="kit-caption">Chunky Candy Sculpt set (♥ 💧 🍃 ★ 🌙 👑 ⚡), Brick &amp; Ice obstacles, and Shuffle · Hammer · Vacuum 3D boosters.</p>
+          </div>
+
+          <div class="store-cta-bar">
+            <div class="store-badges">
+              <div class="play-badge-btn" role="status" aria-label="Coming Soon on App Store">
+                <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M16.365 12.78c-.022-2.29 1.87-3.395 1.955-3.448-1.067-1.56-2.725-1.773-3.31-1.797-1.394-.144-2.743.833-3.452.833-.723 0-1.815-.817-2.992-.794-1.515.023-2.933.9-3.713 2.26-1.604 2.778-.408 6.863 1.132 9.11.77 1.102 1.67 2.333 2.848 2.288 1.153-.047 1.584-.735 2.976-.735 1.38 0 1.784.735 2.987.708 1.238-.02 2.016-1.107 2.758-2.216.885-1.267 1.242-2.517 1.257-2.582-.029-.012-2.393-.914-2.446-3.627ZM14.095 6.08c.62-.765 1.045-1.808.928-2.868-.9.038-2.02.613-2.665 1.36-.566.65-1.073 1.728-.944 2.743 1.012.078 2.047-.482 2.681-1.235Z" fill="#FFFFFF"/>
+                </svg>
+                <div class="play-badge-text">
+                  <span class="play-badge-kicker">iOS · App Store</span>
+                  <span class="play-badge-title">Coming Soon on App Store</span>
+                </div>
+                <span class="status-pill">COMING SOON</span>
+              </div>
+              <div class="play-badge-btn" role="status" aria-label="Coming Soon on Google Play">
+                <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 3.5L14.5 12L4 20.5V3.5Z" fill="#47E5F5"/>
+                  <path d="M4 3.5L17.5 10.2L14.5 12L4 3.5Z" fill="#7CFF9B"/>
+                  <path d="M4 20.5L14.5 12L17.5 13.8L4 20.5Z" fill="#FF4D5A"/>
+                  <path d="M14.5 12L17.5 10.2L20.5 12L17.5 13.8L14.5 12Z" fill="#FFE14D"/>
+                </svg>
+                <div class="play-badge-text">
+                  <span class="play-badge-kicker">Android · Google Play</span>
+                  <span class="play-badge-title">Coming Soon on Google Play</span>
+                </div>
+                <span class="status-pill">COMING SOON</span>
+              </div>
+            </div>
+            <p class="store-note">Our iOS and Android launch is in progress — official store links will appear here on release.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="wrap studio-grid">
+      <article class="window-card">
+        <div class="window-titlebar">
+          <span class="titlebar-label">
+            <span class="pixel-chip">ABOUT</span>
+            <span>About Trex Studio</span>
+          </span>
+          <span class="win-controls" aria-hidden="true"><span>—</span><span>□</span><span class="is-close">✕</span></span>
+        </div>
+        <div class="window-body">
+          <h3>Independent mobile puzzle craft from Vietnam</h3>
+          <p>
+            Trex Studio builds approachable, free-to-play casual puzzle games that blend nostalgic 90s charm with crisp, modern touch ergonomics.
+          </p>
+          <p>
+            We keep things straightforward for players: no account sign-ups, progress saved locally on your device, high-contrast visuals, and smooth offline performance on all iOS and Android devices.
+          </p>
+          <div id="policies" class="policy-links">
+            <a class="btn-3d is-cream" href="/en/privacy-policy/">Privacy Policy</a>
+            <a class="btn-3d is-cream" href="/en/terms/">Terms of Use</a>
+          </div>
+        </div>
+      </article>
+
+      <article id="contact" class="window-card">
+        <div class="window-titlebar">
+          <span class="titlebar-label">
+            <span class="pixel-chip">CONTACT</span>
+            <span>Contact</span>
+          </span>
+          <span class="win-controls" aria-hidden="true"><span>—</span><span>□</span><span class="is-close">✕</span></span>
+        </div>
+        <div class="window-body">
+          <h3>Get in touch</h3>
+          <p>Feedback, bug reports, data requests, or partnership inquiries — email Trex Studio directly at:</p>
+          <div class="email-box">hungnguyendev.work@gmail.com</div>
+          <div>
+            <a class="btn-3d is-pop" href="mailto:hungnguyendev.work@gmail.com">Send an email</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
 </main>
 
 <footer class="site-footer">
-  <div class="wrap">
-    <span>© 2026 Trex Studio</span>
-    <nav aria-label="Footer links">
-      <a href="/en/privacy-policy/">Privacy</a>
-      <a href="/en/terms/">Terms</a>
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span>© 2026 Trex Studio</span>
+    </div>
+    <nav class="footer-nav" aria-label="Footer links">
+      <a href="/en/privacy-policy/">Privacy Policy</a>
+      <a href="/en/terms/">Terms of Use</a>
       <a href="/en/#contact">Contact</a>
-      <a href="/" hreflang="vi" lang="vi">Tiếng Việt</a>
+      <a href="/" hreflang="vi" lang="vi">Tiếng Việt (VI)</a>
     </nav>
   </div>
 </footer>
+
+<script>
+(function(){
+  var btn = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('main-nav');
+  if (!btn || !nav) return;
+  btn.addEventListener('click', function(){
+    var open = nav.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(link){
+    link.addEventListener('click', function(){
+      nav.classList.remove('is-open');
+      btn.setAttribute('aria-expanded', 'false');
+    });
+  });
+})();
+</script>
 </body>
 </html>

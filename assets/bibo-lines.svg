@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 1024 1024" role="img" aria-label="Bibo Lines">
+<defs><radialGradient id="ic-bg" cx=".5" cy=".36" r=".78"><stop offset="0" stop-color="#2563EB"/><stop offset=".55" stop-color="#102D94"/><stop offset="1" stop-color="#071342"/></radialGradient>
+<pattern id="ic-dot" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="16" cy="16" r="3.4" fill="#82C3FF" fill-opacity=".16"/></pattern><linearGradient id="ic-cream" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FCF9F2"/><stop offset="1" stop-color="#EAE3D2"/></linearGradient>
+<linearGradient id="ic-bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2D7CFF"/><stop offset="1" stop-color="#1042C7"/></linearGradient>
+<linearGradient id="ic-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF7B7B"/><stop offset="1" stop-color="#D93A3A"/></linearGradient>
+<linearGradient id="ic-well" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#060B22"/><stop offset="1" stop-color="#0C153A"/></linearGradient></defs>
+<rect width="1024" height="1024" fill="url(#ic-bg)"/><rect width="1024" height="1024" fill="url(#ic-dot)"/>
+<g transform="translate(512 512) scale(1.08) translate(-512 -509)">
+<rect x="152" y="176" width="720" height="720" rx="92" fill="#0F172A"/>
+<rect x="152" y="132" width="720" height="730" rx="92" fill="#8792B4" stroke="#0F172A" stroke-width="22"/>
+<rect x="152" y="132" width="720" height="696" rx="92" fill="url(#ic-cream)" stroke="#0F172A" stroke-width="22"/>
+<path d="M187 246V236a62 62 0 0 1 62-62H775a62 62 0 0 1 62 62V288H187Z" fill="url(#ic-bar)"/><rect x="222" y="184" width="580" height="10" rx="5" fill="#fff" fill-opacity=".5"/>
+<rect x="584" y="206" width="58" height="58" rx="14" fill="url(#ic-cream)" stroke="#0F172A" stroke-width="9"/>
+<rect x="660" y="206" width="58" height="58" rx="14" fill="url(#ic-cream)" stroke="#0F172A" stroke-width="9"/>
+<rect x="736" y="206" width="58" height="58" rx="14" fill="url(#ic-red)" stroke="#0F172A" stroke-width="9"/>
+<rect x="194" y="306" width="636" height="480" rx="44" fill="url(#ic-well)" stroke="#0F172A" stroke-width="12"/>
+<rect x="212" y="322" width="147" height="146" rx="20" fill="#142B85"/>
+<rect x="363" y="322" width="147" height="146" rx="20" fill="#0E216B"/>
+<rect x="514" y="322" width="147" height="146" rx="20" fill="#142B85"/>
+<rect x="665" y="322" width="147" height="146" rx="20" fill="#0E216B"/>
+<rect x="212" y="472" width="147" height="146" rx="20" fill="#0E216B"/>
+<rect x="363" y="472" width="147" height="146" rx="20" fill="#142B85"/>
+<rect x="514" y="472" width="147" height="146" rx="20" fill="#0E216B"/>
+<rect x="665" y="472" width="147" height="146" rx="20" fill="#142B85"/>
+<rect x="212" y="622" width="147" height="146" rx="20" fill="#142B85"/>
+<rect x="363" y="622" width="147" height="146" rx="20" fill="#0E216B"/>
+<rect x="514" y="622" width="147" height="146" rx="20" fill="#142B85"/>
+<rect x="665" y="622" width="147" height="146" rx="20" fill="#0E216B"/>
+<!-- art/ui-v1/ball_red.svg --><g transform="translate(155 577) rotate(0 143 143) scale(2.23438)"><defs>
+    <radialGradient id="ball-red-body-1" cx="0.36" cy="0.30" r="0.68">
+      <stop offset="0" stop-color="#FF6B6B"/>
+      <stop offset="0.54" stop-color="#D93A3A"/>
+      <stop offset="1" stop-color="#7A1414"/>
+    </radialGradient>
+    <radialGradient id="ball-red-bounce-1" cx="0.68" cy="0.80" r="0.46">
+      <stop offset="0" stop-color="#FFD4D4" stop-opacity="0.52"/>
+      <stop offset="0.6" stop-color="#FF98A0" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#FF98A0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="64" cy="117.5" rx="33" ry="5" fill="#040A24" fill-opacity="0.42"/>
+  <circle cx="64" cy="62" r="54" fill="url(#ball-red-body-1)"/>
+  <circle cx="64" cy="62" r="53" fill="url(#ball-red-bounce-1)"/>
+  <circle cx="64" cy="62" r="51.5" fill="none" stroke="#FF98A0" stroke-opacity="0.48" stroke-width="2.6"/>
+  <path d="M32 102 A48 48 0 0 0 108 44" fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M29 37 A42 42 0 0 1 56 20" fill="none" stroke="#FFFFFF" stroke-opacity="0.92" stroke-width="7.5" stroke-linecap="round"/>
+  <circle cx="23.5" cy="49.5" r="4" fill="#FFFFFF" fill-opacity="0.9"/>
+  <circle cx="64" cy="62" r="54" fill="none" stroke="#0F172A" stroke-width="2.2"/>
+  <g transform="translate(0, -1.8)">
+    <path d="M64 87 C39 71 36 52 44 42 C50 35 59 38 64 46 C69 38 78 35 84 42 C92 52 89 71 64 87 Z" fill="#450606" fill-opacity="0.75" stroke="#450606" stroke-opacity="0.75" stroke-width="3.2" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(0, 1.8)">
+    <path d="M64 87 C39 71 36 52 44 42 C50 35 59 38 64 46 C69 38 78 35 84 42 C92 52 89 71 64 87 Z" fill="#FFD4D4" fill-opacity="0.52" stroke="#FFD4D4" stroke-opacity="0.42" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+  <path d="M64 87 C39 71 36 52 44 42 C50 35 59 38 64 46 C69 38 78 35 84 42 C92 52 89 71 64 87 Z" fill="#FFFFFF" stroke="#7A1414" stroke-opacity="0.65" stroke-width="1.6" stroke-linejoin="round"/></g>
+<!-- art/ui-v1/ball_green.svg --><g transform="translate(585 229) rotate(0 143 143) scale(2.23438)"><defs>
+    <radialGradient id="ball-green-body-2" cx="0.36" cy="0.30" r="0.68">
+      <stop offset="0" stop-color="#96EC7D"/>
+      <stop offset="0.54" stop-color="#6BCB5B"/>
+      <stop offset="1" stop-color="#22652A"/>
+    </radialGradient>
+    <radialGradient id="ball-green-bounce-2" cx="0.68" cy="0.80" r="0.46">
+      <stop offset="0" stop-color="#DCFAD4" stop-opacity="0.52"/>
+      <stop offset="0.6" stop-color="#B2F5A2" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#B2F5A2" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="64" cy="117.5" rx="33" ry="5" fill="#040A24" fill-opacity="0.42"/>
+  <circle cx="64" cy="62" r="54" fill="url(#ball-green-body-2)"/>
+  <circle cx="64" cy="62" r="53" fill="url(#ball-green-bounce-2)"/>
+  <circle cx="64" cy="62" r="51.5" fill="none" stroke="#B2F5A2" stroke-opacity="0.48" stroke-width="2.6"/>
+  <path d="M32 102 A48 48 0 0 0 108 44" fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M29 37 A42 42 0 0 1 56 20" fill="none" stroke="#FFFFFF" stroke-opacity="0.92" stroke-width="7.5" stroke-linecap="round"/>
+  <circle cx="23.5" cy="49.5" r="4" fill="#FFFFFF" fill-opacity="0.9"/>
+  <circle cx="64" cy="62" r="54" fill="none" stroke="#0F172A" stroke-width="2.2"/>
+  <g transform="translate(0, -1.8)">
+    <path d="M38 87 L43 82 C40 59 54 40 86 38 C85 70 65 84 46 82 L41 87 Z" fill="#0D3613" fill-opacity="0.90" stroke="#0D3613" stroke-opacity="0.90" stroke-width="4.2" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(0, 1.8)">
+    <path d="M38 87 L43 82 C40 59 54 40 86 38 C85 70 65 84 46 82 L41 87 Z" fill="#DCFAD4" fill-opacity="0.52" stroke="#DCFAD4" stroke-opacity="0.42" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+  <path d="M38 87 L43 82 C40 59 54 40 86 38 C85 70 65 84 46 82 L41 87 Z" fill="#FFFFFF" stroke="#22652A" stroke-opacity="0.65" stroke-width="1.6" stroke-linejoin="round"/></g>
+<!-- art/ui-v1/ball_yellow.svg --><g transform="translate(348 381) rotate(0 165 165) scale(2.57812)"><defs>
+    <radialGradient id="ball-yellow-body-3" cx="0.36" cy="0.30" r="0.68">
+      <stop offset="0" stop-color="#FFE676"/>
+      <stop offset="0.54" stop-color="#F7C531"/>
+      <stop offset="1" stop-color="#8A6200"/>
+    </radialGradient>
+    <radialGradient id="ball-yellow-bounce-3" cx="0.68" cy="0.80" r="0.46">
+      <stop offset="0" stop-color="#FFF8CC" stop-opacity="0.52"/>
+      <stop offset="0.6" stop-color="#FFF099" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#FFF099" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="64" cy="117.5" rx="33" ry="5" fill="#040A24" fill-opacity="0.42"/>
+  <circle cx="64" cy="62" r="54" fill="url(#ball-yellow-body-3)"/>
+  <circle cx="64" cy="62" r="53" fill="url(#ball-yellow-bounce-3)"/>
+  <circle cx="64" cy="62" r="51.5" fill="none" stroke="#FFF099" stroke-opacity="0.48" stroke-width="2.6"/>
+  <path d="M32 102 A48 48 0 0 0 108 44" fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M29 37 A42 42 0 0 1 56 20" fill="none" stroke="#FFFFFF" stroke-opacity="0.92" stroke-width="7.5" stroke-linecap="round"/>
+  <circle cx="23.5" cy="49.5" r="4" fill="#FFFFFF" fill-opacity="0.9"/>
+  <circle cx="64" cy="62" r="54" fill="none" stroke="#0F172A" stroke-width="2.2"/>
+  <g transform="translate(0, 2)">
+    <path d="M 64 36 L 71.52 52.64 L 89.68 54.66 L 76.17 66.96 L 79.87 84.84 L 64 75.8 L 48.13 84.84 L 51.83 66.96 L 38.32 54.66 L 56.48 52.64 Z" fill="#FFFFFF" fill-opacity="0.78" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="2.8" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(0, -1.4)">
+    <path d="M 64 36 L 71.52 52.64 L 89.68 54.66 L 76.17 66.96 L 79.87 84.84 L 64 75.8 L 48.13 84.84 L 51.83 66.96 L 38.32 54.66 L 56.48 52.64 Z" fill="#8A6200" fill-opacity="0.75" stroke="#8A6200" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+  <path d="M 64 36 L 71.52 52.64 L 89.68 54.66 L 76.17 66.96 L 79.87 84.84 L 64 75.8 L 48.13 84.84 L 51.83 66.96 L 38.32 54.66 L 56.48 52.64 Z" fill="#0F172A" stroke="#0F172A" stroke-width="1.2" stroke-linejoin="round"/></g>
+<!-- art/ui-v1/sprite_spark.svg --><g transform="translate(270 344) rotate(0 60 60) scale(1.87500)"><defs>
+    <radialGradient id="sprite-spark-halo-4" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="0.38" stop-color="#FFE14D" stop-opacity="0.68"/>
+      <stop offset="1" stop-color="#FFB020" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="32" cy="32" r="28" fill="url(#sprite-spark-halo-4)"/>
+  <path d="M32 3 L38.5 25.5 L61 32 L38.5 38.5 L32 61 L25.5 38.5 L3 32 L25.5 25.5 Z" fill="#FFE14D"/>
+  <path d="M32 10 L36.5 27.5 L54 32 L36.5 36.5 L32 54 L27.5 36.5 L10 32 L27.5 27.5 Z" fill="#FFF8CC"/>
+  <path d="M32 18 L34.8 29.2 L46 32 L34.8 34.8 L32 46 L29.2 34.8 L18 32 L29.2 29.2 Z" fill="#FFFFFF"/>
+  <circle cx="16" cy="16" r="2.6" fill="#FFF8CC"/>
+  <circle cx="48" cy="16" r="2.6" fill="#FFF8CC"/>
+  <circle cx="16" cy="48" r="2.6" fill="#FFF8CC"/>
+  <circle cx="48" cy="48" r="2.6" fill="#FFF8CC"/></g>
+<!-- art/ui-v1/sprite_spark.svg --><g transform="translate(676 636) rotate(0 48 48) scale(1.50000)"><defs>
+    <radialGradient id="sprite-spark-halo-5" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="0.38" stop-color="#FFE14D" stop-opacity="0.68"/>
+      <stop offset="1" stop-color="#FFB020" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="32" cy="32" r="28" fill="url(#sprite-spark-halo-5)"/>
+  <path d="M32 3 L38.5 25.5 L61 32 L38.5 38.5 L32 61 L25.5 38.5 L3 32 L25.5 25.5 Z" fill="#FFE14D"/>
+  <path d="M32 10 L36.5 27.5 L54 32 L36.5 36.5 L32 54 L27.5 36.5 L10 32 L27.5 27.5 Z" fill="#FFF8CC"/>
+  <path d="M32 18 L34.8 29.2 L46 32 L34.8 34.8 L32 46 L29.2 34.8 L18 32 L29.2 29.2 Z" fill="#FFFFFF"/>
+  <circle cx="16" cy="16" r="2.6" fill="#FFF8CC"/>
+  <circle cx="48" cy="16" r="2.6" fill="#FFF8CC"/>
+  <circle cx="16" cy="48" r="2.6" fill="#FFF8CC"/>
+  <circle cx="48" cy="48" r="2.6" fill="#FFF8CC"/></g>
+</g>
+</svg>

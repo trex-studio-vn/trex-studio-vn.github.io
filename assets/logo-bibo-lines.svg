@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="244" height="28" viewBox="0 0 61 7" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">BIBO LINES</title>
+  <!-- Lettering based on Silkscreen Bold v1.001. Copyright 2001 The Silkscreen Project Authors (SIL OFL 1.1). -->
+  <defs>
+    <g id="logo-bibo">
+      <path d="M1.5 5.5L1.5 0.5L5.5 0.5L5.5 1.5L6.5 1.5L6.5 2.5L5.5 2.5L5.5 3.5L6.5 3.5L6.5 4.5L5.5 4.5L5.5 5.5ZM3.5 1.5L3.5 2.5L4.5 2.5L4.5 1.5ZM3.5 3.5L3.5 4.5L4.5 4.5L4.5 3.5Z"/>
+      <path d="M8.5 5.5L8.5 0.5L10.5 0.5L10.5 5.5Z"/>
+      <path d="M12.5 5.5L12.5 0.5L16.5 0.5L16.5 1.5L17.5 1.5L17.5 2.5L16.5 2.5L16.5 3.5L17.5 3.5L17.5 4.5L16.5 4.5L16.5 5.5ZM14.5 1.5L14.5 2.5L15.5 2.5L15.5 1.5ZM14.5 3.5L14.5 4.5L15.5 4.5L15.5 3.5Z"/>
+      <path d="M20.5 5.5L20.5 4.5L19.5 4.5L19.5 1.5L20.5 1.5L20.5 0.5L23.5 0.5L23.5 1.5L24.5 1.5L24.5 4.5L23.5 4.5L23.5 5.5ZM21.5 1.5L21.5 4.5L22.5 4.5L22.5 1.5Z"/>
+    </g>
+    <g id="logo-bibo-shadow">
+      <path d="M1.5 5.5L1.5 0.5L5.5 0.5L5.5 1.5L6.5 1.5L6.5 2.5L5.5 2.5L5.5 3.5L6.5 3.5L6.5 4.5L5.5 4.5L5.5 5.5Z"/>
+      <path d="M8.5 5.5L8.5 0.5L10.5 0.5L10.5 5.5Z"/>
+      <path d="M12.5 5.5L12.5 0.5L16.5 0.5L16.5 1.5L17.5 1.5L17.5 2.5L16.5 2.5L16.5 3.5L17.5 3.5L17.5 4.5L16.5 4.5L16.5 5.5Z"/>
+      <path d="M20.5 5.5L20.5 4.5L19.5 4.5L19.5 1.5L20.5 1.5L20.5 0.5L23.5 0.5L23.5 1.5L24.5 1.5L24.5 4.5L23.5 4.5L23.5 5.5Z"/>
+    </g>
+    <g id="logo-lines">
+      <path d="M30.5 5.5L30.5 0.5L32.5 0.5L32.5 4.5L34.5 4.5L34.5 5.5Z"/>
+      <path d="M36.5 5.5L36.5 0.5L38.5 0.5L38.5 5.5Z"/>
+      <path d="M40.5 5.5L40.5 0.5L42.5 0.5L42.5 1.5L43.5 1.5L43.5 2.5L44.5 2.5L44.5 0.5L46.5 0.5L46.5 5.5L44.5 5.5L44.5 4.5L43.5 4.5L43.5 3.5L42.5 3.5L42.5 5.5Z"/>
+      <path d="M48.5 5.5L48.5 0.5L52.5 0.5L52.5 1.5L50.5 1.5L50.5 2.5L52.5 2.5L52.5 3.5L50.5 3.5L50.5 4.5L52.5 4.5L52.5 5.5Z"/>
+      <path d="M54.5 5.5L54.5 4.5L57.5 4.5L57.5 3.5L55.5 3.5L55.5 2.5L54.5 2.5L54.5 1.5L55.5 1.5L55.5 0.5L59.5 0.5L59.5 1.5L56.5 1.5L56.5 2.5L58.5 2.5L58.5 3.5L59.5 3.5L59.5 4.5L58.5 4.5L58.5 5.5Z"/>
+    </g>
+    <g id="logo-lines-shadow">
+      <path d="M30.5 5.5L30.5 0.5L32.5 0.5L32.5 4.5L34.5 4.5L34.5 5.5Z"/>
+      <path d="M36.5 5.5L36.5 0.5L38.5 0.5L38.5 5.5Z"/>
+      <path d="M40.5 5.5L40.5 0.5L42.5 0.5L42.5 1.5L43.5 1.5L43.5 2.5L44.5 2.5L44.5 0.5L46.5 0.5L46.5 5.5L44.5 5.5L44.5 4.5L43.5 4.5L43.5 3.5L42.5 3.5L42.5 5.5Z"/>
+      <path d="M48.5 5.5L48.5 0.5L52.5 0.5L52.5 1.5L50.5 1.5L50.5 2.5L52.5 2.5L52.5 3.5L50.5 3.5L50.5 4.5L52.5 4.5L52.5 5.5Z"/>
+      <path d="M54.5 5.5L54.5 4.5L57.5 4.5L57.5 3.5L55.5 3.5L55.5 2.5L54.5 2.5L54.5 1.5L55.5 1.5L55.5 0.5L59.5 0.5L59.5 1.5L56.5 1.5L56.5 2.5L58.5 2.5L58.5 3.5L59.5 3.5L59.5 4.5L58.5 4.5L58.5 5.5Z"/>
+    </g>
+  </defs>
+  <use href="#logo-bibo-shadow" transform="translate(0 0.55)" fill="#0F172A" stroke="#0F172A" stroke-width="0.7"/>
+  <use href="#logo-lines-shadow" transform="translate(0 0.55)" fill="#0F172A" stroke="#0F172A" stroke-width="0.7"/>
+  <use href="#logo-bibo" fill="#FFE14D" stroke="#0F172A" stroke-width="0.7" paint-order="stroke"/>
+  <use href="#logo-lines" fill="#FFFFFF" stroke="#0F172A" stroke-width="0.7" paint-order="stroke"/>
+</svg>
